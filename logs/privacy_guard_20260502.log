@@ -1,0 +1,108 @@
+[2026-05-02 07:36:27] [INFO] Config loaded from config.json
+[2026-05-02 07:36:27] [INFO] ==================================================
+[2026-05-02 07:36:27] [INFO]   Privacy Guard System  Starting Up
+[2026-05-02 07:36:27] [INFO] ==================================================
+[2026-05-02 07:36:28] [INFO] Opening camera index 0 ...
+[2026-05-02 07:36:30] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-05-02 07:36:30] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-05-02 07:36:41] [DEBUG] Config saved to config.json
+[2026-05-02 07:36:41] [INFO] ROI set: (108, 129, 419, 256)
+[2026-05-02 07:36:41] [INFO] Motion triggered! sens=3 score=5318 (thr=3227) | Count=1
+[2026-05-02 07:36:41] [WARNING] MOTION DETECTED — score=5318
+[2026-05-02 07:36:42] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:36:47] [INFO] Motion triggered! sens=3 score=5234 (thr=3227) | Count=2
+[2026-05-02 07:36:47] [WARNING] MOTION DETECTED — score=5234
+[2026-05-02 07:36:48] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:36:56] [INFO] Motion triggered! sens=3 score=4588 (thr=3227) | Count=3
+[2026-05-02 07:36:56] [WARNING] MOTION DETECTED — score=4588
+[2026-05-02 07:36:57] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:37:05] [INFO] Motion triggered! sens=3 score=4008 (thr=3227) | Count=4
+[2026-05-02 07:37:05] [WARNING] MOTION DETECTED — score=4008
+[2026-05-02 07:37:06] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:37:15] [INFO] Shutting down Privacy Guard System...
+[2026-05-02 07:37:15] [INFO] Camera released.
+[2026-05-02 07:37:15] [DEBUG] Config saved to config.json
+[2026-05-02 07:37:15] [INFO] Goodbye.
+[2026-05-02 07:37:20] [INFO] Config loaded from config.json
+[2026-05-02 07:37:20] [INFO] ==================================================
+[2026-05-02 07:37:20] [INFO]   Privacy Guard System  Starting Up
+[2026-05-02 07:37:20] [INFO] ==================================================
+[2026-05-02 07:37:21] [INFO] Opening camera index 0 ...
+[2026-05-02 07:37:23] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-05-02 07:37:23] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-05-02 07:37:32] [INFO] Resolution changed to 1280x720
+[2026-05-02 07:37:32] [DEBUG] Config saved to config.json
+[2026-05-02 07:37:43] [INFO] Motion triggered! sens=3 score=3971 (thr=3227) | Count=1
+[2026-05-02 07:37:43] [WARNING] MOTION DETECTED — score=3971
+[2026-05-02 07:37:43] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:37:54] [INFO] Shutting down Privacy Guard System...
+[2026-05-02 07:37:54] [INFO] Camera released.
+[2026-05-02 07:37:54] [DEBUG] Config saved to config.json
+[2026-05-02 07:37:54] [INFO] Goodbye.
+[2026-05-02 07:58:07] [INFO] Config loaded from config.json
+[2026-05-02 07:58:07] [INFO] ==================================================
+[2026-05-02 07:58:07] [INFO]   Privacy Guard System  Starting Up
+[2026-05-02 07:58:07] [INFO] ==================================================
+[2026-05-02 07:58:08] [INFO] Opening camera index 0 ...
+[2026-05-02 07:58:10] [INFO] Camera 0 ready — 1280x720 @ 30fps
+[2026-05-02 07:58:10] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-05-02 07:58:12] [INFO] Motion triggered! sens=3 score=3776 (thr=3227) | Count=1
+[2026-05-02 07:58:12] [WARNING] MOTION DETECTED — score=3776
+[2026-05-02 07:58:12] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:12] [INFO]   KILL [brave.exe] PID=4516 — launching nuclear kill
+[2026-05-02 07:58:12] [INFO]   KILLED: brave.exe (PID 4516) — all layers fired
+[2026-05-02 07:58:12] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:12] [INFO]   KILL [brave.exe] PID=6548 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 6548) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=10080 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 10080) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=11260 — launching nuclear kill
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=4516
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=12596
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=15576
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=14196
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=6548
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=15788
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=16288
+[2026-05-02 07:58:13] [DEBUG]     Killed child PID=15280
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 11260) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=12596 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 12596) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=14196 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 14196) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=15280 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 15280) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=15788 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 15788) — all layers fired
+[2026-05-02 07:58:13] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:13] [INFO]   KILL [brave.exe] PID=16288 — launching nuclear kill
+[2026-05-02 07:58:13] [INFO]   KILLED: brave.exe (PID 16288) — all layers fired
+[2026-05-02 07:58:13] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: []
+[2026-05-02 07:58:14] [INFO] Opening alert URL in Microsoft Edge: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:58:19] [INFO] Motion triggered! sens=3 score=5956 (thr=3227) | Count=2
+[2026-05-02 07:58:19] [WARNING] MOTION DETECTED — score=5956
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Minimize: msedge.exe
+[2026-05-02 07:58:19] [INFO] ACTION → Force-close: brave.exe
+[2026-05-02 07:58:19] [INFO]   KILL [brave.exe] PID=15788 — launching nuclear kill
+[2026-05-02 07:58:19] [DEBUG]     psutil.kill failed: process no longer exists and its PID has been reused (pid=15788, name='brave.exe')
+[2026-05-02 07:58:19] [INFO]   KILLED: brave.exe (PID 15788) — all layers fired
+[2026-05-02 07:58:19] [INFO] Action summary — Closed: ['brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-05-02 07:58:20] [INFO] Opening alert URL in Microsoft Edge: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-05-02 07:58:20] [INFO] Shutting down Privacy Guard System...
+[2026-05-02 07:58:20] [INFO] Camera released.
+[2026-05-02 07:58:20] [DEBUG] Config saved to config.json
+[2026-05-02 07:58:20] [INFO] Goodbye.

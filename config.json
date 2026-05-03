@@ -1,0 +1,72 @@
+{
+    "camera_index": 0,
+    "motion_sensitivity": 3,
+    "cooldown": 5,
+    "resolution": "1280x720",
+    "show_camera_feed": true,
+    "test_mode": false,
+    "alert_url": "https://www.youtube.com/watch?v=_j5IMd5oc9s",
+    "alert_url_enabled": true,
+    "protected_processes": [
+        "explorer.exe",
+        "winlogon.exe",
+        "csrss.exe",
+        "wininit.exe",
+        "services.exe",
+        "lsass.exe",
+        "dwm.exe",
+        "svchost.exe",
+        "system",
+        "registry",
+        "python.exe",
+        "pythonw.exe",
+        "privacy_guard.py"
+    ],
+    "target_applications": [
+        "chrome.exe",
+        "firefox.exe",
+        "msedge.exe",
+        "notepad.exe",
+        "calc.exe",
+        "mspaint.exe",
+        "winword.exe",
+        "excel.exe",
+        "powerpnt.exe",
+        "outlook.exe",
+        "teams.exe",
+        "discord.exe",
+        "spotify.exe",
+        "vlc.exe",
+        "steam.exe",
+        "code.exe",
+        "whatsapp.exe",
+        "telegram.exe",
+        "zoom.exe",
+        "brave.exe",
+        "rdr2.exe"
+    ],
+    "force_close_list": [
+        "brave.exe",
+        "iw5sp.exe",
+        "AC4BFSP.exe",
+        "rdr2.exe",
+        "PlayRDR2.exe",
+        "amazonbasics gaming mouse abim03.exe"
+    ],
+    "min_area": 500,
+    "zoom_level": 2.5,
+    "custom_app_entries": [
+        {
+            "name": "\"C:\\Program Files (x86)\\AmazonBasics Gaming Mouse ABIM03\\AmazonBasics Gaming Mouse ABIM03.exe\"",
+            "exe": "amazonbasics gaming mouse abim03.exe",
+            "path": "C:\\Program Files (x86)\\AmazonBasics Gaming Mouse ABIM03\\AmazonBasics Gaming Mouse ABIM03.exe",
+            "action": "force"
+        }
+    ],
+    "roi": [
+        108,
+        129,
+        419,
+        256
+    ]
+}

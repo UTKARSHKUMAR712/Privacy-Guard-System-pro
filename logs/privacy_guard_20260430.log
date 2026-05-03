@@ -1,0 +1,1063 @@
+[2026-04-30 08:23:54] [INFO] Config loaded from config.json
+[2026-04-30 08:23:54] [INFO] ==================================================
+[2026-04-30 08:23:54] [INFO]   Privacy Guard System  Starting Up
+[2026-04-30 08:23:54] [INFO] ==================================================
+[2026-04-30 08:23:56] [INFO] Opening camera index 0 ...
+[2026-04-30 08:23:58] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-04-30 08:23:58] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-30 08:24:23] [INFO] Motion triggered! Score=2565 | Count=1
+[2026-04-30 08:24:23] [WARNING] MOTION DETECTED — score=2565
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=6804 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 6804) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=7432 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 7432) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=8000 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 8000) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=12532 — launching nuclear kill
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=12988
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=7432
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=8000
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=15560
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=12804
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=13284
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=15600
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=15384
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=13540
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=13264
+[2026-04-30 08:24:23] [DEBUG]     Killed child PID=8324
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 12532) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=12804 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 12804) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=13264 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 13264) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=13284 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 13284) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=15384 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 15384) — all layers fired
+[2026-04-30 08:24:23] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:23] [INFO]   KILL [brave.exe] PID=15560 — launching nuclear kill
+[2026-04-30 08:24:23] [INFO]   KILLED: brave.exe (PID 15560) — all layers fired
+[2026-04-30 08:24:23] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: []
+[2026-04-30 08:24:24] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:24:34] [INFO] Motion triggered! Score=1515 | Count=2
+[2026-04-30 08:24:34] [WARNING] MOTION DETECTED — score=1515
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:24:34] [INFO]   KILL [brave.exe] PID=13284 — launching nuclear kill
+[2026-04-30 08:24:34] [DEBUG]     psutil.kill failed: process no longer exists and its PID has been reused (pid=13284, name='brave.exe')
+[2026-04-30 08:24:34] [INFO]   KILLED: brave.exe (PID 13284) — all layers fired
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:34] [INFO] Action summary — Closed: ['brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:24:35] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:24:43] [INFO] Motion triggered! Score=2198 | Count=3
+[2026-04-30 08:24:43] [WARNING] MOTION DETECTED — score=2198
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:24:43] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:24:44] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:24:49] [DEBUG] Config saved to config.json
+[2026-04-30 08:24:49] [INFO] ROI cleared — full frame detection.
+[2026-04-30 08:24:55] [INFO] Camera released.
+[2026-04-30 08:25:02] [DEBUG] Config saved to config.json
+[2026-04-30 08:25:02] [INFO] Opening camera index 1 ...
+[2026-04-30 08:25:03] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-30 08:25:03] [INFO] Motion triggered! Score=2453 | Count=4
+[2026-04-30 08:25:03] [WARNING] MOTION DETECTED — score=2453
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:25:03] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:25:04] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:25:20] [DEBUG] Config saved to config.json
+[2026-04-30 08:25:20] [INFO] ROI set: (721, 94, 134, 138)
+[2026-04-30 08:25:47] [DEBUG] Config saved to config.json
+[2026-04-30 08:25:47] [INFO] ROI set: (502, 63, 216, 398)
+[2026-04-30 08:27:03] [INFO] Sensitivity updated -> 500
+[2026-04-30 08:27:03] [INFO] Motion triggered! Score=2668 | Count=5
+[2026-04-30 08:27:03] [WARNING] MOTION DETECTED — score=2668
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:03] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:27:04] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:27:31] [DEBUG] Config saved to config.json
+[2026-04-30 08:27:31] [INFO] ROI cleared — full frame detection.
+[2026-04-30 08:27:45] [INFO] Motion triggered! Score=7112 | Count=6
+[2026-04-30 08:27:45] [WARNING] MOTION DETECTED — score=7112
+[2026-04-30 08:27:45] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:45] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:45] [INFO]   KILL [brave.exe] PID=1836 — launching nuclear kill
+[2026-04-30 08:27:45] [INFO]   KILLED: brave.exe (PID 1836) — all layers fired
+[2026-04-30 08:27:45] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:45] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:45] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:45] [INFO]   KILL [brave.exe] PID=3764 — launching nuclear kill
+[2026-04-30 08:27:45] [INFO]   KILLED: brave.exe (PID 3764) — all layers fired
+[2026-04-30 08:27:45] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:45] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:45] [INFO]   KILL [brave.exe] PID=5868 — launching nuclear kill
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 5868) — all layers fired
+[2026-04-30 08:27:46] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:46] [INFO]   KILL [brave.exe] PID=6012 — launching nuclear kill
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=12888
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=9312
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=11032
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=1836
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=3764
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=13964
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=5868
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=10884
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=16080
+[2026-04-30 08:27:46] [DEBUG]     Killed child PID=6796
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 6012) — all layers fired
+[2026-04-30 08:27:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:46] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:46] [INFO]   KILL [brave.exe] PID=9312 — launching nuclear kill
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 9312) — all layers fired
+[2026-04-30 08:27:46] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:46] [INFO]   KILL [brave.exe] PID=10884 — launching nuclear kill
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 10884) — all layers fired
+[2026-04-30 08:27:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:27:46] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:46] [INFO]   KILL [brave.exe] PID=11032 — launching nuclear kill
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 11032) — all layers fired
+[2026-04-30 08:27:46] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:46] [INFO]   KILL [brave.exe] PID=13964 — launching nuclear kill
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 13964) — all layers fired
+[2026-04-30 08:27:46] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:27:46] [INFO]   KILL [brave.exe] PID=16080 — launching nuclear kill
+[2026-04-30 08:27:46] [INFO]   KILLED: brave.exe (PID 16080) — all layers fired
+[2026-04-30 08:27:46] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:27:47] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:28:01] [INFO] Motion triggered! Score=6940 | Count=7
+[2026-04-30 08:28:01] [WARNING] MOTION DETECTED — score=6940
+[2026-04-30 08:28:01] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:01] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:01] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:01] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:01] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:01] [INFO]   KILL [brave.exe] PID=3108 — launching nuclear kill
+[2026-04-30 08:28:01] [INFO]   KILLED: brave.exe (PID 3108) — all layers fired
+[2026-04-30 08:28:01] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:01] [INFO]   KILL [brave.exe] PID=3652 — launching nuclear kill
+[2026-04-30 08:28:01] [INFO]   KILLED: brave.exe (PID 3652) — all layers fired
+[2026-04-30 08:28:01] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:01] [INFO]   KILL [brave.exe] PID=3924 — launching nuclear kill
+[2026-04-30 08:28:02] [INFO]   KILLED: brave.exe (PID 3924) — all layers fired
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:02] [INFO]   KILL [brave.exe] PID=4660 — launching nuclear kill
+[2026-04-30 08:28:02] [INFO]   KILLED: brave.exe (PID 4660) — all layers fired
+[2026-04-30 08:28:02] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:02] [INFO]   KILL [brave.exe] PID=5056 — launching nuclear kill
+[2026-04-30 08:28:02] [INFO]   KILLED: brave.exe (PID 5056) — all layers fired
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:02] [INFO]   KILL [brave.exe] PID=8404 — launching nuclear kill
+[2026-04-30 08:28:02] [INFO]   KILLED: brave.exe (PID 8404) — all layers fired
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:02] [INFO]   KILL [brave.exe] PID=12632 — launching nuclear kill
+[2026-04-30 08:28:02] [INFO]   KILLED: brave.exe (PID 12632) — all layers fired
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:02] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:02] [INFO]   KILL [brave.exe] PID=15012 — launching nuclear kill
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=5056
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=3108
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=12632
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=3652
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=3924
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=8404
+[2026-04-30 08:28:02] [DEBUG]     Killed child PID=4660
+[2026-04-30 08:28:02] [INFO]   KILLED: brave.exe (PID 15012) — all layers fired
+[2026-04-30 08:28:02] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:28:03] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:28:15] [DEBUG] Config saved to config.json
+[2026-04-30 08:28:15] [INFO] ROI set: (506, 71, 189, 381)
+[2026-04-30 08:28:39] [INFO] Motion triggered! Score=516 | Count=8
+[2026-04-30 08:28:39] [WARNING] MOTION DETECTED — score=516
+[2026-04-30 08:28:39] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:39] [INFO]   KILL [brave.exe] PID=1404 — launching nuclear kill
+[2026-04-30 08:28:39] [INFO]   KILLED: brave.exe (PID 1404) — all layers fired
+[2026-04-30 08:28:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:39] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:39] [INFO]   KILL [brave.exe] PID=4684 — launching nuclear kill
+[2026-04-30 08:28:39] [INFO]   KILLED: brave.exe (PID 4684) — all layers fired
+[2026-04-30 08:28:39] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:39] [INFO]   KILL [brave.exe] PID=5008 — launching nuclear kill
+[2026-04-30 08:28:39] [INFO]   KILLED: brave.exe (PID 5008) — all layers fired
+[2026-04-30 08:28:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:39] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:39] [INFO]   KILL [brave.exe] PID=6400 — launching nuclear kill
+[2026-04-30 08:28:39] [INFO]   KILLED: brave.exe (PID 6400) — all layers fired
+[2026-04-30 08:28:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:39] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:39] [INFO]   KILL [brave.exe] PID=9112 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 9112) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=9172 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 9172) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=9196 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 9196) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=9756 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 9756) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=9924 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 9924) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=11136 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 11136) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:40] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:40] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=12688 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 12688) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=13344 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 13344) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=13996 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 13996) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:40] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=14752 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 14752) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=16004 — launching nuclear kill
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 16004) — all layers fired
+[2026-04-30 08:28:40] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:28:40] [INFO]   KILL [brave.exe] PID=16300 — launching nuclear kill
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=14752
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=12688
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=13996
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=13344
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=11136
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=9196
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=9172
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=16004
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=6400
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=9924
+[2026-04-30 08:28:40] [DEBUG]     Killed child PID=6976
+[2026-04-30 08:28:40] [INFO]   KILLED: brave.exe (PID 16300) — all layers fired
+[2026-04-30 08:28:40] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:28:41] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:29:03] [INFO] Motion triggered! Score=656 | Count=9
+[2026-04-30 08:29:03] [WARNING] MOTION DETECTED — score=656
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=1040 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 1040) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=2324 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 2324) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=3868 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 3868) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=6204 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 6204) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=6728 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 6728) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=6972 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 6972) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=9268 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 9268) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=12860 — launching nuclear kill
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 12860) — all layers fired
+[2026-04-30 08:29:03] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:03] [INFO]   KILL [brave.exe] PID=15128 — launching nuclear kill
+[2026-04-30 08:29:03] [DEBUG]     Killed child PID=12860
+[2026-04-30 08:29:03] [DEBUG]     Killed child PID=3868
+[2026-04-30 08:29:03] [DEBUG]     Killed child PID=6728
+[2026-04-30 08:29:03] [DEBUG]     Killed child PID=9268
+[2026-04-30 08:29:03] [DEBUG]     Killed child PID=6972
+[2026-04-30 08:29:03] [DEBUG]     Killed child PID=7556
+[2026-04-30 08:29:03] [INFO]   KILLED: brave.exe (PID 15128) — all layers fired
+[2026-04-30 08:29:03] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:29:04] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:29:12] [INFO] Motion triggered! Score=1172 | Count=10
+[2026-04-30 08:29:12] [WARNING] MOTION DETECTED — score=1172
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:29:12] [INFO]   KILL [brave.exe] PID=9268 — launching nuclear kill
+[2026-04-30 08:29:12] [DEBUG]     psutil.kill failed: process no longer exists and its PID has been reused (pid=9268, name='brave.exe')
+[2026-04-30 08:29:12] [INFO]   KILLED: brave.exe (PID 9268) — all layers fired
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:12] [INFO] Action summary — Closed: ['brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:29:12] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:29:17] [INFO] Motion triggered! Score=1015 | Count=11
+[2026-04-30 08:29:17] [WARNING] MOTION DETECTED — score=1015
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:17] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:29:17] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:29:24] [INFO] Motion triggered! Score=1284 | Count=12
+[2026-04-30 08:29:24] [WARNING] MOTION DETECTED — score=1284
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:29:24] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:29:24] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:29:32] [DEBUG] Config saved to config.json
+[2026-04-30 08:29:32] [INFO] ROI set: (737, 89, 145, 60)
+[2026-04-30 08:33:36] [INFO] Shutting down Privacy Guard System...
+[2026-04-30 08:33:36] [INFO] Camera released.
+[2026-04-30 08:33:36] [DEBUG] Config saved to config.json
+[2026-04-30 08:33:36] [INFO] Goodbye.
+[2026-04-30 08:33:41] [INFO] Config loaded from config.json
+[2026-04-30 08:33:41] [INFO] ==================================================
+[2026-04-30 08:33:41] [INFO]   Privacy Guard System  Starting Up
+[2026-04-30 08:33:41] [INFO] ==================================================
+[2026-04-30 08:33:42] [INFO] Opening camera index 1 ...
+[2026-04-30 08:33:43] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-30 08:33:43] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-30 08:33:43] [INFO] Motion triggered! sens=1 score=9715 (thr=150) | Count=1
+[2026-04-30 08:33:43] [WARNING] MOTION DETECTED — score=9715
+[2026-04-30 08:33:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=2416 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 2416) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=2808 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 2808) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=3252 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 3252) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=4324 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 4324) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=4836 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 4836) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=5364 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 5364) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=6916 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 6916) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=7472 — launching nuclear kill
+[2026-04-30 08:33:43] [INFO]   KILLED: brave.exe (PID 7472) — all layers fired
+[2026-04-30 08:33:43] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:43] [INFO]   KILL [brave.exe] PID=9728 — launching nuclear kill
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 9728) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:44] [INFO]   KILL [brave.exe] PID=10012 — launching nuclear kill
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 10012) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:44] [INFO]   KILL [brave.exe] PID=11136 — launching nuclear kill
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=11336
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=7472
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=10012
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=4324
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=13188
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=13760
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=4836
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=12968
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=9728
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=3252
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=10608
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=4504
+[2026-04-30 08:33:44] [DEBUG]     Killed child PID=15204
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 11136) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:44] [INFO]   KILL [brave.exe] PID=11336 — launching nuclear kill
+[2026-04-30 08:33:44] [DEBUG]     psutil.kill failed: process no longer exists (pid=11336, name='brave.exe')
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 11336) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:44] [INFO]   KILL [brave.exe] PID=12968 — launching nuclear kill
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 12968) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:44] [INFO]   KILL [brave.exe] PID=13188 — launching nuclear kill
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 13188) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:44] [INFO]   KILL [brave.exe] PID=13760 — launching nuclear kill
+[2026-04-30 08:33:44] [INFO]   KILLED: brave.exe (PID 13760) — all layers fired
+[2026-04-30 08:33:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:44] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:33:45] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:33:48] [INFO] Motion triggered! sens=1 score=282 (thr=150) | Count=2
+[2026-04-30 08:33:48] [WARNING] MOTION DETECTED — score=282
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:33:48] [INFO]   KILL [brave.exe] PID=6916 — launching nuclear kill
+[2026-04-30 08:33:48] [DEBUG]     psutil.kill failed: process no longer exists and its PID has been reused (pid=6916, name='brave.exe')
+[2026-04-30 08:33:48] [INFO]   KILLED: brave.exe (PID 6916) — all layers fired
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:48] [INFO] Action summary — Closed: ['brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:33:49] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:33:59] [INFO] Motion triggered! sens=1 score=154 (thr=150) | Count=3
+[2026-04-30 08:33:59] [WARNING] MOTION DETECTED — score=154
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:33:59] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:34:00] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:34:08] [DEBUG] Config saved to config.json
+[2026-04-30 08:34:08] [INFO] ROI set: (490, 66, 214, 219)
+[2026-04-30 08:34:08] [INFO] Motion triggered! sens=1 score=532 (thr=150) | Count=4
+[2026-04-30 08:34:08] [WARNING] MOTION DETECTED — score=532
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:08] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:34:09] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:34:31] [INFO] Sensitivity updated -> 4
+[2026-04-30 08:34:31] [INFO] Motion triggered! sens=4 score=25305 (thr=4766) | Count=5
+[2026-04-30 08:34:31] [WARNING] MOTION DETECTED — score=25305
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:31] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:34:31] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:34:55] [INFO] Sensitivity updated -> 3
+[2026-04-30 08:34:55] [INFO] Motion triggered! sens=3 score=4522 (thr=3227) | Count=6
+[2026-04-30 08:34:55] [WARNING] MOTION DETECTED — score=4522
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:34:55] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:34:56] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:35:21] [INFO] Motion triggered! sens=3 score=3425 (thr=3227) | Count=7
+[2026-04-30 08:35:21] [WARNING] MOTION DETECTED — score=3425
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=2368 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 2368) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=2824 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 2824) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=4880 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 4880) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=7156 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 7156) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=7832 — launching nuclear kill
+[2026-04-30 08:35:21] [DEBUG]     Killed child PID=9856
+[2026-04-30 08:35:21] [DEBUG]     Killed child PID=9396
+[2026-04-30 08:35:21] [DEBUG]     Killed child PID=9924
+[2026-04-30 08:35:21] [DEBUG]     Killed child PID=12312
+[2026-04-30 08:35:21] [DEBUG]     Killed child PID=4880
+[2026-04-30 08:35:21] [DEBUG]     Killed child PID=15700
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 7832) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=9396 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 9396) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=9856 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 9856) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=12312 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 12312) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:21] [INFO]   KILL [brave.exe] PID=15700 — launching nuclear kill
+[2026-04-30 08:35:21] [INFO]   KILLED: brave.exe (PID 15700) — all layers fired
+[2026-04-30 08:35:21] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:21] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:35:22] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:35:28] [INFO] Motion triggered! sens=3 score=3478 (thr=3227) | Count=8
+[2026-04-30 08:35:28] [WARNING] MOTION DETECTED — score=3478
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=1540 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 1540) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=2412 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 2412) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=5900 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 5900) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=6068 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 6068) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=7476 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 7476) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=8000 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 8000) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=10980 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 10980) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=14188 — launching nuclear kill
+[2026-04-30 08:35:28] [DEBUG]     Killed child PID=7476
+[2026-04-30 08:35:28] [DEBUG]     Killed child PID=6068
+[2026-04-30 08:35:28] [DEBUG]     Killed child PID=10980
+[2026-04-30 08:35:28] [DEBUG]     Killed child PID=14224
+[2026-04-30 08:35:28] [DEBUG]     Killed child PID=11956
+[2026-04-30 08:35:28] [DEBUG]     Killed child PID=9608
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 14188) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:28] [INFO]   KILL [brave.exe] PID=14224 — launching nuclear kill
+[2026-04-30 08:35:28] [INFO]   KILLED: brave.exe (PID 14224) — all layers fired
+[2026-04-30 08:35:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:28] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:35:29] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:35:44] [INFO] Motion triggered! sens=3 score=3828 (thr=3227) | Count=9
+[2026-04-30 08:35:44] [WARNING] MOTION DETECTED — score=3828
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=268 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 268) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=1540 — launching nuclear kill
+[2026-04-30 08:35:44] [DEBUG]     psutil.kill failed: process no longer exists and its PID has been reused (pid=1540, name='brave.exe')
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 1540) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=4156 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 4156) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=5192 — launching nuclear kill
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=9420
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=268
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=10052
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=12696
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=8780
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=9476
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=5492
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=4156
+[2026-04-30 08:35:44] [DEBUG]     Killed child PID=5256
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 5192) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=5256 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 5256) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=5492 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 5492) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=8780 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 8780) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=9476 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 9476) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:35:44] [INFO]   KILL [brave.exe] PID=10052 — launching nuclear kill
+[2026-04-30 08:35:44] [INFO]   KILLED: brave.exe (PID 10052) — all layers fired
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:35:44] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:35:45] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:36:15] [INFO] Motion triggered! sens=3 score=6494 (thr=3227) | Count=10
+[2026-04-30 08:36:15] [WARNING] MOTION DETECTED — score=6494
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:15] [INFO]   KILL [brave.exe] PID=4192 — launching nuclear kill
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=10432
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=7964
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=8460
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=13760
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=10692
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=15832
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=4996
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=7244
+[2026-04-30 08:36:15] [DEBUG]     Killed child PID=15600
+[2026-04-30 08:36:15] [INFO]   KILLED: brave.exe (PID 4192) — all layers fired
+[2026-04-30 08:36:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:15] [INFO]   KILL [brave.exe] PID=4996 — launching nuclear kill
+[2026-04-30 08:36:15] [INFO]   KILLED: brave.exe (PID 4996) — all layers fired
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:15] [INFO]   KILL [brave.exe] PID=7964 — launching nuclear kill
+[2026-04-30 08:36:15] [INFO]   KILLED: brave.exe (PID 7964) — all layers fired
+[2026-04-30 08:36:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:15] [INFO]   KILL [brave.exe] PID=8460 — launching nuclear kill
+[2026-04-30 08:36:15] [INFO]   KILLED: brave.exe (PID 8460) — all layers fired
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:15] [INFO]   KILL [brave.exe] PID=10692 — launching nuclear kill
+[2026-04-30 08:36:15] [INFO]   KILLED: brave.exe (PID 10692) — all layers fired
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:15] [INFO]   KILL [brave.exe] PID=15600 — launching nuclear kill
+[2026-04-30 08:36:15] [INFO]   KILLED: brave.exe (PID 15600) — all layers fired
+[2026-04-30 08:36:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:15] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:36:16] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:36:34] [INFO] Motion triggered! sens=3 score=6354 (thr=3227) | Count=11
+[2026-04-30 08:36:34] [WARNING] MOTION DETECTED — score=6354
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=2064 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 2064) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=8820 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 8820) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=10748 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 10748) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=11484 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 11484) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=11860 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 11860) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=13916 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 13916) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=14268 — launching nuclear kill
+[2026-04-30 08:36:34] [DEBUG]     Killed child PID=13916
+[2026-04-30 08:36:34] [DEBUG]     Killed child PID=15452
+[2026-04-30 08:36:34] [DEBUG]     Killed child PID=11860
+[2026-04-30 08:36:34] [DEBUG]     Killed child PID=16224
+[2026-04-30 08:36:34] [DEBUG]     Killed child PID=8052
+[2026-04-30 08:36:34] [DEBUG]     Killed child PID=9916
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 14268) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=15452 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 15452) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:36:34] [INFO]   KILL [brave.exe] PID=16224 — launching nuclear kill
+[2026-04-30 08:36:34] [INFO]   KILLED: brave.exe (PID 16224) — all layers fired
+[2026-04-30 08:36:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:36:34] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:36:35] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:37:02] [INFO] Motion triggered! sens=3 score=5518 (thr=3227) | Count=12
+[2026-04-30 08:37:02] [WARNING] MOTION DETECTED — score=5518
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:37:02] [INFO]   KILL [brave.exe] PID=11484 — launching nuclear kill
+[2026-04-30 08:37:02] [DEBUG]     psutil.kill failed: process no longer exists and its PID has been reused (pid=11484, name='brave.exe')
+[2026-04-30 08:37:02] [INFO]   KILLED: brave.exe (PID 11484) — all layers fired
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:02] [INFO] Action summary — Closed: ['brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:37:02] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:37:07] [INFO] Motion triggered! sens=3 score=3280 (thr=3227) | Count=13
+[2026-04-30 08:37:07] [WARNING] MOTION DETECTED — score=3280
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:37:07] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:37:08] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:37:18] [INFO] Shutting down Privacy Guard System...
+[2026-04-30 08:37:18] [INFO] Camera released.
+[2026-04-30 08:37:18] [DEBUG] Config saved to config.json
+[2026-04-30 08:37:18] [INFO] Goodbye.
+[2026-04-30 08:44:50] [INFO] Config loaded from config.json
+[2026-04-30 08:44:50] [INFO] ==================================================
+[2026-04-30 08:44:50] [INFO]   Privacy Guard System  Starting Up
+[2026-04-30 08:44:50] [INFO] ==================================================
+[2026-04-30 08:44:51] [INFO] Opening camera index 1 ...
+[2026-04-30 08:44:51] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-30 08:44:51] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-30 08:44:56] [INFO] Camera released.
+[2026-04-30 08:45:03] [DEBUG] Config saved to config.json
+[2026-04-30 08:45:03] [INFO] Opening camera index 0 ...
+[2026-04-30 08:45:05] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-04-30 08:45:11] [DEBUG] Config saved to config.json
+[2026-04-30 08:45:11] [INFO] ROI set: (44, 28, 149, 163)
+[2026-04-30 08:45:15] [INFO] Motion triggered! sens=3 score=4642 (thr=3227) | Count=1
+[2026-04-30 08:45:15] [WARNING] MOTION DETECTED — score=4642
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=3800 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 3800) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=4024 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 4024) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=6656 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 6656) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=8568 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 8568) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=9136 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 9136) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=10200 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 10200) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=10400 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 10400) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=10604 — launching nuclear kill
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=14004
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=10780
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=12928
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=9136
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=15052
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=13600
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=4024
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=6656
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=8568
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=10400
+[2026-04-30 08:45:15] [DEBUG]     Killed child PID=15660
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 10604) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=10780 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 10780) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=12928 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 12928) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=13600 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 13600) — all layers fired
+[2026-04-30 08:45:15] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:45:15] [INFO]   KILL [brave.exe] PID=15052 — launching nuclear kill
+[2026-04-30 08:45:15] [INFO]   KILLED: brave.exe (PID 15052) — all layers fired
+[2026-04-30 08:45:15] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:45:16] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:45:28] [INFO] Motion triggered! sens=3 score=3381 (thr=3227) | Count=2
+[2026-04-30 08:45:28] [WARNING] MOTION DETECTED — score=3381
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:28] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:45:29] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:45:34] [INFO] Motion triggered! sens=3 score=6659 (thr=3227) | Count=3
+[2026-04-30 08:45:34] [WARNING] MOTION DETECTED — score=6659
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:34] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:45:35] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:45:41] [INFO] Motion triggered! sens=3 score=4258 (thr=3227) | Count=4
+[2026-04-30 08:45:41] [WARNING] MOTION DETECTED — score=4258
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:41] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:45:42] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:45:46] [INFO] Motion triggered! sens=3 score=16342 (thr=3227) | Count=5
+[2026-04-30 08:45:46] [WARNING] MOTION DETECTED — score=16342
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:46] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:45:47] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:45:51] [INFO] Motion triggered! sens=3 score=4120 (thr=3227) | Count=6
+[2026-04-30 08:45:51] [WARNING] MOTION DETECTED — score=4120
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:45:51] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:45:52] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:47:51] [INFO] Custom app added -> name='"C:\Program Files (x86)\AmazonBasics Gaming Mouse ABIM03\AmazonBasics Gaming Mouse ABIM03.exe"'  exe='amazonbasics gaming mouse abim03.exe'  action=force  path='C:\Program Files (x86)\AmazonBasics Gaming Mouse ABIM03\AmazonBasics Gaming Mouse ABIM03.exe'
+[2026-04-30 08:47:51] [DEBUG] Config saved to config.json
+[2026-04-30 08:48:45] [INFO] Shutting down Privacy Guard System...
+[2026-04-30 08:48:45] [INFO] Camera released.
+[2026-04-30 08:48:45] [DEBUG] Config saved to config.json
+[2026-04-30 08:48:45] [INFO] Goodbye.
+[2026-04-30 08:48:58] [INFO] Config loaded from config.json
+[2026-04-30 08:48:58] [INFO] ==================================================
+[2026-04-30 08:48:58] [INFO]   Privacy Guard System  Starting Up
+[2026-04-30 08:48:58] [INFO] ==================================================
+[2026-04-30 08:48:59] [INFO] Opening camera index 0 ...
+[2026-04-30 08:49:01] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-04-30 08:49:01] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-30 08:49:06] [INFO] Motion triggered! sens=3 score=3357 (thr=3227) | Count=1
+[2026-04-30 08:49:06] [WARNING] MOTION DETECTED — score=3357
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:49:06] [INFO]   KILL [brave.exe] PID=7264 — launching nuclear kill
+[2026-04-30 08:49:06] [INFO]   KILLED: brave.exe (PID 7264) — all layers fired
+[2026-04-30 08:49:06] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:49:06] [INFO]   KILL [brave.exe] PID=7484 — launching nuclear kill
+[2026-04-30 08:49:06] [DEBUG]     Killed child PID=14640
+[2026-04-30 08:49:06] [DEBUG]     Killed child PID=15968
+[2026-04-30 08:49:06] [DEBUG]     Killed child PID=8168
+[2026-04-30 08:49:06] [DEBUG]     Killed child PID=15204
+[2026-04-30 08:49:06] [DEBUG]     Killed child PID=14668
+[2026-04-30 08:49:06] [INFO]   KILLED: brave.exe (PID 7484) — all layers fired
+[2026-04-30 08:49:06] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:49:06] [INFO]   KILL [brave.exe] PID=8168 — launching nuclear kill
+[2026-04-30 08:49:06] [INFO]   KILLED: brave.exe (PID 8168) — all layers fired
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Force-close: AmazonBasics Gaming Mouse ABIM03.exe
+[2026-04-30 08:49:06] [INFO]   KILL [AmazonBasics Gaming Mouse ABIM03.exe] PID=10064 — launching nuclear kill
+[2026-04-30 08:49:06] [INFO]   KILLED: AmazonBasics Gaming Mouse ABIM03.exe (PID 10064) — all layers fired
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-30 08:49:06] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:49:06] [INFO]   KILL [brave.exe] PID=14668 — launching nuclear kill
+[2026-04-30 08:49:06] [INFO]   KILLED: brave.exe (PID 14668) — all layers fired
+[2026-04-30 08:49:06] [INFO] ACTION → Force-close: brave.exe
+[2026-04-30 08:49:06] [INFO]   KILL [brave.exe] PID=15968 — launching nuclear kill
+[2026-04-30 08:49:06] [INFO]   KILLED: brave.exe (PID 15968) — all layers fired
+[2026-04-30 08:49:06] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'AmazonBasics Gaming Mouse ABIM03.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-30 08:49:07] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-30 08:49:14] [INFO] Shutting down Privacy Guard System...
+[2026-04-30 08:49:14] [INFO] Camera released.
+[2026-04-30 08:49:14] [DEBUG] Config saved to config.json
+[2026-04-30 08:49:14] [INFO] Goodbye.

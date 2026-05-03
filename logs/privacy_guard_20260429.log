@@ -1,0 +1,1298 @@
+[2026-04-29 16:57:49] [INFO] Config loaded from config.json
+[2026-04-29 16:57:49] [INFO] ==================================================
+[2026-04-29 16:57:49] [INFO]   Privacy Guard System  Starting Up
+[2026-04-29 16:57:49] [INFO] ==================================================
+[2026-04-29 16:57:50] [INFO] Opening camera index 1 ...
+[2026-04-29 16:57:50] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-29 16:57:50] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-29 16:57:50] [INFO] Motion triggered! Score=2453 | Count=1
+[2026-04-29 16:57:50] [WARNING] MOTION DETECTED — score=2453
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=2084 — launching nuclear kill
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 2084) — all layers fired
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=2680 — launching nuclear kill
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 2680) — all layers fired
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=3652 — launching nuclear kill
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 3652) — all layers fired
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=3840 — launching nuclear kill
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 3840) — all layers fired
+[2026-04-29 16:57:50] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=12592 — launching nuclear kill
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 12592) — all layers fired
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=14276 — launching nuclear kill
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 14276) — all layers fired
+[2026-04-29 16:57:50] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:50] [INFO]   KILL [brave.exe] PID=14900 — launching nuclear kill
+[2026-04-29 16:57:50] [DEBUG]     Killed child PID=3652
+[2026-04-29 16:57:50] [DEBUG]     Killed child PID=14276
+[2026-04-29 16:57:50] [DEBUG]     Killed child PID=15888
+[2026-04-29 16:57:50] [DEBUG]     Killed child PID=2680
+[2026-04-29 16:57:50] [DEBUG]     Killed child PID=17080
+[2026-04-29 16:57:50] [DEBUG]     Killed child PID=17048
+[2026-04-29 16:57:50] [INFO]   KILLED: brave.exe (PID 14900) — all layers fired
+[2026-04-29 16:57:51] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:51] [INFO]   KILL [brave.exe] PID=15888 — launching nuclear kill
+[2026-04-29 16:57:51] [INFO]   KILLED: brave.exe (PID 15888) — all layers fired
+[2026-04-29 16:57:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:51] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:51] [INFO]   KILL [brave.exe] PID=17048 — launching nuclear kill
+[2026-04-29 16:57:51] [INFO]   KILLED: brave.exe (PID 17048) — all layers fired
+[2026-04-29 16:57:51] [INFO] ACTION → Force-close: brave.exe
+[2026-04-29 16:57:51] [INFO]   KILL [brave.exe] PID=17080 — launching nuclear kill
+[2026-04-29 16:57:51] [INFO]   KILLED: brave.exe (PID 17080) — all layers fired
+[2026-04-29 16:57:51] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:57:51] [INFO] Action summary — Closed: ['brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe', 'brave.exe'] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:57:51] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:57:58] [INFO] Camera released.
+[2026-04-29 16:58:06] [DEBUG] Config saved to config.json
+[2026-04-29 16:58:06] [INFO] Opening camera index 0 ...
+[2026-04-29 16:58:08] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-04-29 16:58:22] [DEBUG] Config saved to config.json
+[2026-04-29 16:58:22] [INFO] ROI set: (306, 97, 285, 249)
+[2026-04-29 16:58:22] [INFO] Motion triggered! Score=139717 | Count=2
+[2026-04-29 16:58:22] [WARNING] MOTION DETECTED — score=139717
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:22] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:23] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:27] [INFO] Motion triggered! Score=122030 | Count=3
+[2026-04-29 16:58:27] [WARNING] MOTION DETECTED — score=122030
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:27] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:28] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:32] [INFO] Motion triggered! Score=128390 | Count=4
+[2026-04-29 16:58:32] [WARNING] MOTION DETECTED — score=128390
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:32] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:33] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:37] [INFO] Motion triggered! Score=133266 | Count=5
+[2026-04-29 16:58:37] [WARNING] MOTION DETECTED — score=133266
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:37] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:38] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:42] [INFO] Motion triggered! Score=135110 | Count=6
+[2026-04-29 16:58:42] [WARNING] MOTION DETECTED — score=135110
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:42] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:43] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:47] [INFO] Motion triggered! Score=135442 | Count=7
+[2026-04-29 16:58:47] [WARNING] MOTION DETECTED — score=135442
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:47] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:48] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:52] [INFO] Motion triggered! Score=135143 | Count=8
+[2026-04-29 16:58:52] [WARNING] MOTION DETECTED — score=135143
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:52] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:53] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:58:57] [INFO] Motion triggered! Score=133848 | Count=9
+[2026-04-29 16:58:57] [WARNING] MOTION DETECTED — score=133848
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:58:57] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:58:58] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:59:02] [INFO] Motion triggered! Score=130106 | Count=10
+[2026-04-29 16:59:02] [WARNING] MOTION DETECTED — score=130106
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 16:59:02] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 16:59:03] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 16:59:06] [INFO] Shutting down Privacy Guard System...
+[2026-04-29 16:59:07] [INFO] Camera released.
+[2026-04-29 16:59:07] [DEBUG] Config saved to config.json
+[2026-04-29 16:59:07] [INFO] Goodbye.
+[2026-04-29 17:03:26] [INFO] Config loaded from config.json
+[2026-04-29 17:03:26] [INFO] ==================================================
+[2026-04-29 17:03:26] [INFO]   Privacy Guard System  Starting Up
+[2026-04-29 17:03:26] [INFO] ==================================================
+[2026-04-29 17:03:27] [INFO] Opening camera index 0 ...
+[2026-04-29 17:03:30] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-04-29 17:03:30] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-29 17:03:30] [INFO] Motion triggered! Score=129532 | Count=1
+[2026-04-29 17:03:30] [WARNING] MOTION DETECTED — score=129532
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:30] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:03:31] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:03:34] [INFO] Camera released.
+[2026-04-29 17:03:38] [DEBUG] Config saved to config.json
+[2026-04-29 17:03:38] [INFO] Opening camera index 1 ...
+[2026-04-29 17:03:38] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-29 17:03:38] [INFO] Motion triggered! Score=9814 | Count=2
+[2026-04-29 17:03:38] [WARNING] MOTION DETECTED — score=9814
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:38] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:03:39] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:03:43] [INFO] Motion triggered! Score=10333 | Count=3
+[2026-04-29 17:03:43] [WARNING] MOTION DETECTED — score=10333
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:43] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:03:44] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:03:48] [INFO] Motion triggered! Score=10018 | Count=4
+[2026-04-29 17:03:48] [WARNING] MOTION DETECTED — score=10018
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:48] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:03:49] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:03:53] [INFO] Motion triggered! Score=10326 | Count=5
+[2026-04-29 17:03:53] [WARNING] MOTION DETECTED — score=10326
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:53] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:03:54] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:03:58] [INFO] Motion triggered! Score=281408 | Count=6
+[2026-04-29 17:03:58] [WARNING] MOTION DETECTED — score=281408
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:03:58] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:03:59] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:03] [INFO] Motion triggered! Score=282147 | Count=7
+[2026-04-29 17:04:03] [WARNING] MOTION DETECTED — score=282147
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:03] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:04] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:08] [INFO] Motion triggered! Score=295613 | Count=8
+[2026-04-29 17:04:08] [WARNING] MOTION DETECTED — score=295613
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:08] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:09] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:13] [INFO] Motion triggered! Score=323882 | Count=9
+[2026-04-29 17:04:13] [WARNING] MOTION DETECTED — score=323882
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:13] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:14] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:18] [INFO] Motion triggered! Score=313140 | Count=10
+[2026-04-29 17:04:18] [WARNING] MOTION DETECTED — score=313140
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:18] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:19] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:23] [INFO] Motion triggered! Score=250882 | Count=11
+[2026-04-29 17:04:23] [WARNING] MOTION DETECTED — score=250882
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:23] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:24] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:28] [INFO] Motion triggered! Score=183039 | Count=12
+[2026-04-29 17:04:28] [WARNING] MOTION DETECTED — score=183039
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:28] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:29] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:33] [INFO] Motion triggered! Score=321930 | Count=13
+[2026-04-29 17:04:33] [WARNING] MOTION DETECTED — score=321930
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:33] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:34] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:34] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:38] [DEBUG] Config saved to config.json
+[2026-04-29 17:04:38] [INFO] ROI cleared — full frame detection.
+[2026-04-29 17:04:39] [INFO] Motion triggered! Score=2672 | Count=14
+[2026-04-29 17:04:39] [WARNING] MOTION DETECTED — score=2672
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:39] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:40] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:47] [DEBUG] Config saved to config.json
+[2026-04-29 17:04:47] [INFO] ROI set: (695, 105, 157, 65)
+[2026-04-29 17:04:47] [INFO] Motion triggered! Score=371100 | Count=15
+[2026-04-29 17:04:47] [WARNING] MOTION DETECTED — score=371100
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:47] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:48] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:52] [INFO] Motion triggered! Score=371668 | Count=16
+[2026-04-29 17:04:52] [WARNING] MOTION DETECTED — score=371668
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:52] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:53] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:04:57] [INFO] Motion triggered! Score=371326 | Count=17
+[2026-04-29 17:04:57] [WARNING] MOTION DETECTED — score=371326
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:04:57] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:04:58] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:02] [INFO] Motion triggered! Score=358140 | Count=18
+[2026-04-29 17:05:02] [WARNING] MOTION DETECTED — score=358140
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:02] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:03] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:07] [INFO] Motion triggered! Score=373238 | Count=19
+[2026-04-29 17:05:07] [WARNING] MOTION DETECTED — score=373238
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:07] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:08] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:12] [INFO] Motion triggered! Score=365958 | Count=20
+[2026-04-29 17:05:12] [WARNING] MOTION DETECTED — score=365958
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:12] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:13] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:17] [INFO] Motion triggered! Score=152122 | Count=21
+[2026-04-29 17:05:17] [WARNING] MOTION DETECTED — score=152122
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:17] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:18] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:22] [INFO] Motion triggered! Score=288472 | Count=22
+[2026-04-29 17:05:22] [WARNING] MOTION DETECTED — score=288472
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:22] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:23] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:27] [INFO] Motion triggered! Score=307226 | Count=23
+[2026-04-29 17:05:27] [WARNING] MOTION DETECTED — score=307226
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:27] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:28] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:32] [INFO] Motion triggered! Score=306424 | Count=24
+[2026-04-29 17:05:32] [WARNING] MOTION DETECTED — score=306424
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:32] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:33] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:37] [INFO] Motion triggered! Score=308108 | Count=25
+[2026-04-29 17:05:37] [WARNING] MOTION DETECTED — score=308108
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:37] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:38] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:42] [INFO] Motion triggered! Score=306160 | Count=26
+[2026-04-29 17:05:42] [WARNING] MOTION DETECTED — score=306160
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:42] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:43] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:47] [INFO] Motion triggered! Score=309602 | Count=27
+[2026-04-29 17:05:47] [WARNING] MOTION DETECTED — score=309602
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:47] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:48] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:52] [INFO] Motion triggered! Score=331450 | Count=28
+[2026-04-29 17:05:52] [WARNING] MOTION DETECTED — score=331450
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:52] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:53] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:05:57] [INFO] Motion triggered! Score=252901 | Count=29
+[2026-04-29 17:05:57] [WARNING] MOTION DETECTED — score=252901
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:05:57] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:05:58] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:06:02] [INFO] Motion triggered! Score=353722 | Count=30
+[2026-04-29 17:06:02] [WARNING] MOTION DETECTED — score=353722
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:02] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:06:03] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:06:07] [INFO] Motion triggered! Score=324460 | Count=31
+[2026-04-29 17:06:07] [WARNING] MOTION DETECTED — score=324460
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:07] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:06:08] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:06:12] [DEBUG] Config saved to config.json
+[2026-04-29 17:06:12] [INFO] ROI cleared — full frame detection.
+[2026-04-29 17:06:27] [DEBUG] Config saved to config.json
+[2026-04-29 17:06:27] [INFO] ROI set: (688, 41, 198, 113)
+[2026-04-29 17:06:27] [INFO] Motion triggered! Score=322142 | Count=32
+[2026-04-29 17:06:27] [WARNING] MOTION DETECTED — score=322142
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:27] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:06:27] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:06:32] [INFO] Motion triggered! Score=322124 | Count=33
+[2026-04-29 17:06:32] [WARNING] MOTION DETECTED — score=322124
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:06:32] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:06:33] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:06:35] [DEBUG] Config saved to config.json
+[2026-04-29 17:06:35] [INFO] ROI cleared — full frame detection.
+[2026-04-29 17:06:50] [INFO] Shutting down Privacy Guard System...
+[2026-04-29 17:06:50] [INFO] Camera released.
+[2026-04-29 17:06:50] [DEBUG] Config saved to config.json
+[2026-04-29 17:06:50] [INFO] Goodbye.
+[2026-04-29 17:10:59] [INFO] Config loaded from config.json
+[2026-04-29 17:10:59] [INFO] ==================================================
+[2026-04-29 17:10:59] [INFO]   Privacy Guard System  Starting Up
+[2026-04-29 17:10:59] [INFO] ==================================================
+[2026-04-29 17:11:00] [INFO] Opening camera index 1 ...
+[2026-04-29 17:11:01] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-29 17:11:01] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-29 17:12:04] [INFO] Config loaded from config.json
+[2026-04-29 17:12:04] [INFO] ==================================================
+[2026-04-29 17:12:04] [INFO]   Privacy Guard System  Starting Up
+[2026-04-29 17:12:04] [INFO] ==================================================
+[2026-04-29 17:12:05] [INFO] Opening camera index 1 ...
+[2026-04-29 17:12:05] [INFO] Camera 1 ready — 1280x720 @ 30fps
+[2026-04-29 17:12:05] [INFO] System active. Press 'h' in feed window for keybinds.
+[2026-04-29 17:12:06] [INFO] Motion triggered! Score=3205 | Count=1
+[2026-04-29 17:12:06] [WARNING] MOTION DETECTED — score=3205
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:06] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:12:07] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:12:11] [INFO] Camera released.
+[2026-04-29 17:12:15] [DEBUG] Config saved to config.json
+[2026-04-29 17:12:15] [INFO] Opening camera index 0 ...
+[2026-04-29 17:12:18] [INFO] Camera 0 ready — 640x480 @ 30fps
+[2026-04-29 17:12:23] [DEBUG] Config saved to config.json
+[2026-04-29 17:12:23] [INFO] ROI set: (510, 25, 102, 58)
+[2026-04-29 17:12:29] [INFO] Motion triggered! Score=2475 | Count=2
+[2026-04-29 17:12:29] [WARNING] MOTION DETECTED — score=2475
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:29] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:12:30] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:12:48] [INFO] Motion triggered! Score=1730 | Count=3
+[2026-04-29 17:12:48] [WARNING] MOTION DETECTED — score=1730
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:12:48] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:12:49] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:13:00] [DEBUG] Config saved to config.json
+[2026-04-29 17:13:00] [INFO] ROI set: (20, 17, 284, 224)
+[2026-04-29 17:13:07] [INFO] Motion triggered! Score=1848 | Count=4
+[2026-04-29 17:13:07] [WARNING] MOTION DETECTED — score=1848
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:07] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:13:08] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:13:12] [INFO] Motion triggered! Score=2940 | Count=5
+[2026-04-29 17:13:12] [WARNING] MOTION DETECTED — score=2940
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:12] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:13:13] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
+[2026-04-29 17:13:18] [INFO] Motion triggered! Score=1585 | Count=6
+[2026-04-29 17:13:18] [WARNING] MOTION DETECTED — score=1585
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] ACTION → Minimize: msedge.exe
+[2026-04-29 17:13:18] [INFO] Action summary — Closed: [] | Minimized: ['msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe', 'msedge.exe']
+[2026-04-29 17:13:19] [INFO] Opening alert URL: https://www.youtube.com/watch?v=_j5IMd5oc9s
